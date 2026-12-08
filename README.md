@@ -1,10 +1,10 @@
-# ⚡ Coordinate Hyper-Shifts, Cross-Spliced Ensembles & Mega-Hybrid Networks in PyTorch
+#  Coordinate Hyper-Shifts, Cross-Spliced Ensembles & Mega-Hybrid Networks in PyTorch
 
 **Author:** Arsenii Shabrov  
 **Framework:** PyTorch, Scikit-Learn, NumPy  
 ---
 
-## 📌 Overview
+##  Overview
 
 This repository investigates two structural mechanisms and their unified **Mega-Hybrid** combination across **10 diverse tasks** (`3` random seeds: `42, 100, 777`):
 
@@ -14,7 +14,7 @@ This repository investigates two structural mechanisms and their unified **Mega-
 
 ---
 
-## 📊 Benchmark Results
+##  Benchmark Results
 
 ### Study 1: Mega-Hybrid Step-by-Step Ablation (10 Tasks × 3 Seeds)
 
@@ -40,7 +40,7 @@ This repository investigates two structural mechanisms and their unified **Mega-
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 git clone https://github.com
